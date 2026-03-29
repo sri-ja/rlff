@@ -1,0 +1,5 @@
+{
+  "name": "Red Lorry Film Festival Schedule",
+  "description": "A film schedule planner for the Red Lorry Film Festival, allowing users to view screenings, select movies, and download their personalized itinerary.",
+  "requestFramePermissions": []
+}
